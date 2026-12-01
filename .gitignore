@@ -1,3 +1,10 @@
+# Do not commit the input file
+**/day[0-9][0-9].txt
+
+# DO commit the example files
+!**/day[0-9][0-9]_example.txt
+!**/day00.txt
+
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
