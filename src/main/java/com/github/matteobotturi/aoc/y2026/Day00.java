@@ -5,8 +5,8 @@ import com.github.matteobotturi.aoc.common.Day;
 import java.util.List;
 
 public class Day00 extends Day {
-    public Day00(int year, int day) {
-        super(year, day);
+    public Day00() {
+        super(2026, 0);
     }
 
     @Override
