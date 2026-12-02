@@ -10,6 +10,11 @@ public class Day00 extends Day {
     }
 
     @Override
+    public String[] parts_1_and_2(List<String> lines) {
+        return new String[]{null};
+    }
+
+    @Override
     public Object part1(List<String> lines) {
         return null;
     }

@@ -48,12 +48,20 @@ The puzzle text and the personal inputs (`dayXX.txt`) are **excluded** from vers
 1. Clone the repository and open it as a Maven project.
 2. Add your personal input file in `src/main/resources/y<YEAR>/day<XX>.txt`.
 3. Open `Main.java`, instantiate the desired day, and run `main()`:
-```java
-public static void main(String[] args) {
-    new Day01().run(true);  // Run against day01_example.txt
-    new Day01().run(false); // Run against day01.txt
-}
-```
+   1. You can run both part 1 and part 2 together with a `true` as second parameter:
+    ```java
+    public static void main(String[] args) {
+        new Day01().run(true, true);  // Run against day01_example.txt; together part 1 and 2
+        new Day01().run(false, true); // Run against day01.txt; together part 1 and 2
+    }
+    ```
+   2. Or You can run the two parts separated with a `false` as second parameter:
+    ```java
+    public static void main(String[] args) {
+        new Day01().run(true, false);  // Run against day01_example.txt; part 1 and 2 separated
+        new Day01().run(false, false); // Run against day01.txt; part 1 and 2 separated
+    }
+    ```
 
 ### Running via Maven CLI
 ```bash
