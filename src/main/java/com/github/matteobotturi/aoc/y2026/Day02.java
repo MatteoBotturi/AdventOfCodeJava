@@ -50,7 +50,7 @@ public class Day02 extends Day {
             waypoints += waypoints;
 
             a: for (int j = 6; j > 0; j--) {
-                char toCheckIfPresent = waypoints.charAt(waypoints.indexOf(current) + 6 - j);
+                char toCheckIfPresent = waypoints.charAt(waypoints.indexOf(current) + j);
 
                 if (map.containsKey(toCheckIfPresent)) {
                     current = toCheckIfPresent;
