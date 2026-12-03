@@ -16,6 +16,19 @@ public abstract class Day {
 
     public abstract String[] parts_1_and_2(List<String> lines);
 
+    public void run(RunType runType, boolean together) {
+        if (runType == RunType.EXAMPLE) {
+            run(true, together);
+        }
+        else if (runType == RunType.REAL) {
+            run(false, together);
+        }
+        else if (runType == RunType.BOTH) {
+            run(true, together);
+            run(false, together);
+        }
+    }
+
     public void run(boolean useExample, boolean together) {
         List<String> lines = InputReader.readLines(year, day, useExample);
 
